@@ -1,0 +1,11 @@
+127.0.0.1 - - [08/Jan/2026 12:14:34] "GET /Pages/index.html HTTP/1.1" 200 -
+127.0.0.1 - - [08/Jan/2026 12:14:34] "GET /Styles/index.css HTTP/1.1" 200 -
+127.0.0.1 - - [08/Jan/2026 12:14:35] "GET /Assets/Output/jenn-kosar-k5VGs9qQubc-unsplash.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [08/Jan/2026 12:14:35] "GET /Assets/Output/joseph-gonzalez-fdlZBWIP0aM-unsplash.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [08/Jan/2026 12:14:35] "GET /Assets/Output/cala-w6ftFbPCs9I-unsplash.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [08/Jan/2026 12:14:35] "GET /Assets/Output/eaters-collective-pLKgCsBOiw4-unsplash.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [08/Jan/2026 12:14:35] "GET /Assets/Output/food-photographer-jennifer-pallian-8pUjhBm4cLw-unsplash.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [08/Jan/2026 12:14:35] "GET /Assets/Output/chad-montano-gf9777gaYjs-unsplash.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [08/Jan/2026 12:14:35] "GET /Assets/Output/joseph-gonzalez-zcUgjyqEwe8-unsplash.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [08/Jan/2026 12:14:35] "GET /Assets/Output/khloe-arledge-ND3edEmzcdQ-unsplash.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [08/Jan/2026 12:14:35] "GET /Assets/Output/luisana-zerpa-MJPr6nOdppw-unsplash.jpg HTTP/1.1" 200 -
