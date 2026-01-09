@@ -1,0 +1,5 @@
+# Ignore log files
+*.log
+
+# Ignore process ID files
+*.pid
