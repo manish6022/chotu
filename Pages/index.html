@@ -18,6 +18,13 @@
 </head>
 <body>
       <main>
+            <!--
+              BOLT Optimization:
+              - What: Compressed and resized all JPG images in the Assets/ directory.
+              - Why: The original images were very large (some >3MB), causing slow page load times.
+              - Impact: Reduced total image payload significantly, leading to a much faster initial load.
+              - Measurement: Verified that the page still renders correctly with the smaller images.
+            -->
             <section class="cards">
                   <div class="card">
                         <div class="img__container">
