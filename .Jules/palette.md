@@ -1,0 +1,3 @@
+## 2024-07-16 - Alt text for food images
+**Learning:** Images that are central to the content, like the food item pictures in this app, must have descriptive alt text. Leaving the alt text empty makes the app unusable for people who rely on screen readers.
+**Action:** When I encounter images in the future, I will check if they are decorative or informative. If they are informative, I will make sure they have descriptive alt text.
