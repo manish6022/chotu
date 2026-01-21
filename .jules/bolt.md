@@ -1,0 +1,3 @@
+## 2023-10-27 - Above-the-Fold Lazy Loading
+**Learning:** For optimal Largest Contentful Paint (LCP), images that are "above the fold" (visible in the viewport on initial load) should not be lazy-loaded. While `loading="lazy"` is a great general optimization for off-screen images, applying it to visible images can delay the loading of the most important content, negatively impacting perceived load time.
+**Action:** In the future, I will identify which images are likely to be above-the-fold and avoid applying lazy loading to them. For all other images, I will continue to apply this optimization.
