@@ -1,0 +1,3 @@
+## 2024-07-25 - Alt Text is Not Optional for Contentful Images
+**Learning:** I discovered that all the product images, which are essential for understanding the menu items, had empty `alt` attributes. This makes the content completely inaccessible to screen reader users. An empty `alt` tag should only be used for purely decorative images that add no informational value.
+**Action:** I will be more vigilant in future tasks to audit for missing or inappropriate `alt` text on images that convey information. Ensuring contentful images have descriptive `alt` text is a high-impact, low-effort accessibility win.
