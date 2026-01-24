@@ -1,0 +1,3 @@
+## 2024-05-22 - Eager Image Loading Anti-Pattern
+**Learning:** The codebase contains a significant number of images loaded via standard `<img>` tags without the `loading="lazy"` attribute. This constitutes a performance anti-pattern, as it forces the browser to download all images, including those off-screen, during the initial page load. This negatively impacts key performance metrics like First Contentful Paint (FCP) and increases initial bandwidth consumption.
+**Action:** When adding new images or auditing existing pages, I will proactively check for and add `loading="lazy"` to all images that are not critical for the initial viewport. This is a low-risk, high-impact optimization for this specific codebase.
