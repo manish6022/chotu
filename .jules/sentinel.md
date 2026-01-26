@@ -1,0 +1,4 @@
+## 2024-07-22 - Context-Specific CSP is Key
+**Vulnerability:** Absence of a Content Security Policy (CSP).
+**Learning:** A restrictive CSP like `script-src 'none';` might seem like a breaking change on the surface, but it can be the most effective security measure for assets that are intentionally static (e.g., HTML pages with no JavaScript). The key is to verify the asset's actual behavior instead of applying a one-size-fits-all policy.
+**Prevention:** Before implementing a CSP, always audit the specific scripting and resource needs of the page in question. A policy that is appropriate for a dynamic application page would be too permissive for a static one, and vice-versa. Tailor policies to the principle of least privilege for each specific context.
