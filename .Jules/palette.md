@@ -1,0 +1,3 @@
+## 2024-07-25 - Descriptive Alt Text for Content Images
+**Learning:** Images that convey information or are part of the main content, like product photos, must have descriptive alt text. Empty alt attributes (`alt=""`) should only be used for purely decorative images that a screen reader should ignore. In this project, the food images are central to the content and were incorrectly marked as decorative.
+**Action:** When reviewing pages, check for images within the main content flow. If an image depicts something relevant to the user's journey (like a menu item), ensure its `alt` attribute describes the image's content, rather than being empty.
