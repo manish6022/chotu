@@ -37,9 +37,14 @@ main{
 .card:hover{
       cursor: pointer;
       transform: translateY(-20px);
-      box-shadow: whitesmoke;
       box-shadow: 0 16px 32px 0 rgba(26, 11, 11, 0.5);
-      
+}
+
+.card:focus-visible {
+      outline: 3px solid #ffcc00;
+      outline-offset: 4px;
+      transform: translateY(-20px);
+      box-shadow: 0 16px 32px 0 rgba(26, 11, 11, 0.5);
 }
 
 .img__container{
