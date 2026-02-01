@@ -30,7 +30,8 @@ main{
       /* padding:20px; */
       /* border-radius: 20px; */
       background-color: white;
-      transition: all 0.4s ease 0s;
+      /* Optimize transition by specifying properties instead of 'all' */
+      transition: transform 0.4s ease 0s, box-shadow 0.4s ease 0s;
       box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2);
 
 }
@@ -51,6 +52,7 @@ main{
 }
 .img__container img{
       width: 100%;
+      height: auto;
       position: absolute;
       top: 50%;
       left: 50%;
