@@ -4,6 +4,18 @@
       <meta charset="UTF-8">
       <meta http-equiv="X-UA-Compatible" content="IE=edge">
       <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <!--
+            Security Enhancement:
+            Content Security Policy (CSP) limits the sources from which scripts, styles, and other resources can be loaded,
+            mitigating Cross-Site Scripting (XSS) and other injection attacks.
+      -->
+      <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self'; script-src 'self';">
+      <!--
+            Security Enhancement:
+            Referrer-Policy 'strict-origin-when-cross-origin' ensures that the full URL is not leaked to third-party sites,
+            while still providing necessary referrer information for same-origin requests.
+      -->
+      <meta name="referrer" content="strict-origin-when-cross-origin">
 
       <!-- Google Fonts -->
       <link rel="preconnect" href="https://fonts.googleapis.com">
