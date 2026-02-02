@@ -3,6 +3,34 @@
       padding: 0;
       margin: 0;
 }
+
+.skip-link {
+      position: absolute;
+      top: -40px;
+      left: 0;
+      background: #000;
+      color: #fff;
+      padding: 8px;
+      z-index: 100;
+      transition: top 0.3s;
+}
+
+.skip-link:focus {
+      top: 0;
+}
+
+.sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border-width: 0;
+}
+
 body{
       background-color: #f8f7f7;
 }
@@ -60,11 +88,13 @@ main{
       padding: 20px;
 }
 
-.card__header{
+h3.card__header{
       margin-bottom: 10px;
       font-family: 'Montserrat', sans-serif;
       font-size: 1.25rem;
       font-weight: 600;
+      /* Reset default h3 styles */
+      margin-top: 0;
 }
 .card__info{
       display: flex;
