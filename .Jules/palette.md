@@ -1,0 +1,3 @@
+## 2025-05-22 - Accessibility Foundations
+**Learning:** For visually-driven static sites, adding a hidden `<h1>` via `.sr-only` and a "Skip to main content" link significantly improves accessibility for screen reader and keyboard users without altering the intended visual design. Also, Playwright's `is_visible()` check identifies `.sr-only` elements as visible because they maintain a 1px size to remain accessible, which requires specific testing logic (checking for `clip` or dimensions).
+**Action:** Use `.sr-only` for semantic context and always include a skip link. When verifying with Playwright, avoid simple `to_be_visible` assertions for screen-reader-only content.
