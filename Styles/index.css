@@ -6,6 +6,11 @@
 body{
       background-color: #f8f7f7;
 }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border-width: 0; }
+.skip-link { position: absolute; top: -40px; left: 0; background: #FF6F61; color: white; padding: 8px; z-index: 100; text-decoration: none; }
+.skip-link:focus { top: 0; }
+:focus-visible { outline: 3px solid #FF6F61; outline-offset: 2px; }
+
 main{
       display: grid;
       grid-template-columns: 1fr repeat(12,minmax(auto,60px)) 1fr;
