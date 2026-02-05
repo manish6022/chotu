@@ -30,7 +30,8 @@ main{
       /* padding:20px; */
       /* border-radius: 20px; */
       background-color: white;
-      transition: all 0.4s ease 0s;
+      /* Optimization: Replace 'all' with specific properties to reduce layout thrashing */
+      transition: transform 0.4s ease 0s, box-shadow 0.4s ease 0s;
       box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2);
 
 }
